@@ -67,7 +67,7 @@ Global Options:
 
 Output Format:
   The format is automatically detected from output file extension:
-  - .mobi - MOBI format (joint MOBI 6 + KF8 by default)
+  - .mobi - MOBI 6 format
   - .epub - EPUB format
 
 `)

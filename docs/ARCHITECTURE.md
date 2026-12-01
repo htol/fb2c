@@ -107,8 +107,7 @@ verify each item against current code before acting.
    internals for no reason. One options type at the top layer is enough.
 3. **CLI hides engine capabilities.** `ConvertOptions` supports `MobiType`
    (old/new/both), `Title`, `Authors`, `CoverImage`; the CLI exposes none of it and hardcodes
-   `MobiType: "old"` (`cmd/fb2c/convert.go:52`). The help text in `cmd/fb2c/main.go`
-   ("joint MOBI 6 + KF8 by default") contradicts both the code and AGENTS.md.
+   `MobiType: "old"` (`cmd/fb2c/convert.go:52`).
 4. **`OEBBook.Spine` is dead API.** No writer reads it; both outputs are built from the
    monolithic `book.Content` (`AddToSpine` has zero production callers). Either use it or
    remove it.
